@@ -1,0 +1,91 @@
+.athletes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.athlete-card {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 2px solid transparent;
+  overflow: hidden;
+}
+
+.athlete-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-color: #667eea;
+}
+
+.athlete-photo {
+  width: 100%;
+  height: 200px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.athlete-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.athlete-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.athlete-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 20px;
+}
+
+.gender-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.gender-badge.male {
+  background: #3498db;
+  color: white;
+}
+
+.gender-badge.female {
+  background: #e91e63;
+  color: white;
+}
+
+.athlete-info p {
+  margin: 10px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+.athlete-info strong {
+  color: #333;
+  margin-right: 8px;
+}
+
+.loading,
+.no-data {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  font-size: 18px;
+}
+

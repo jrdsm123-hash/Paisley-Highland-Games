@@ -1,0 +1,111 @@
+.countdown-page {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  padding: 40px 0;
+}
+
+.countdown-card {
+  background: white;
+  border-radius: 20px;
+  padding: 60px 40px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.countdown-card h1 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.countdown-subtitle {
+  font-size: 20px;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.countdown-display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+.time-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.time-value {
+  font-size: 72px;
+  font-weight: bold;
+  color: #667eea;
+  line-height: 1;
+  margin-bottom: 10px;
+  min-width: 100px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.time-label {
+  font-size: 18px;
+  color: #666;
+  font-weight: 500;
+}
+
+.time-separator {
+  font-size: 48px;
+  color: #667eea;
+  font-weight: bold;
+  margin: 0 10px;
+}
+
+.countdown-info {
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 2px solid #e0e0e0;
+}
+
+.countdown-info p {
+  font-size: 18px;
+  color: #666;
+}
+
+.expired-message {
+  padding: 40px 0;
+}
+
+.expired-message h2 {
+  font-size: 48px;
+  color: #27ae60;
+  margin-bottom: 20px;
+}
+
+.expired-message p {
+  font-size: 24px;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .time-value {
+    font-size: 48px;
+    min-width: 70px;
+  }
+  
+  .time-separator {
+    font-size: 32px;
+  }
+  
+  .countdown-card {
+    padding: 40px 20px;
+  }
+}
+

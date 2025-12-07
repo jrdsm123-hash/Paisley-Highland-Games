@@ -1,0 +1,32 @@
+{
+  "name": "paisley-highland-sports",
+  "version": "1.0.0",
+  "description": "佩斯利高地运动会网站",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server/index.js",
+    "client": "cd client && npm start",
+    "install-all": "npm install && cd client && npm install",
+    "test-db": "node test-db-connection.js",
+    "init-db": "node init-database.js",
+    "update-db-photo": "node update-db-photo.js"
+  },
+  "keywords": ["sports", "react", "mysql"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "body-parser": "^1.20.2",
+    "multer": "^1.4.5-lts.1",
+    "express-session": "^1.17.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "concurrently": "^8.2.2"
+  }
+}
+
